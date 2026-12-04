@@ -42,6 +42,8 @@ To be written from `data/findings.json` once `analyse.sh` exists.
 
 **Manual samples used different addresses.** The manual samples saved the OpenRouter model catalog and the Hugging Face trending list, not the per-provider addresses approved in our proposal, so they contain no availability data. `bin/collect.sh` collects the approved addresses.
 
+ **The hourly cron jobs failed to collect data** (producing empty 34-byte files) due to an incorrect working directory path in crontab. We updated the cron entry to point to the project root and added logging.
+
 ## 6. What we would do differently
 
 To be completed at the end of the semester.
