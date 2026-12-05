@@ -87,7 +87,7 @@ jq -n \
   '{
     collected_utc: $collected_utc,
     huggingface: $hf[0],
-    openrouter: $or[0],
+    "openrouter": $or[0],
     errors: $errors[0]
   }' > "$COMBINED_FILE" 2>>"$ERR_LOG"
 
