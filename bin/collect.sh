@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_DIR="/home/liag/it-fundamentals-project"
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TMP_DIR="$PROJECT_DIR/tmp"
 RAW_DIR="$PROJECT_DIR/raw"
 DATE_DIR="$(date +%Y-%m-%d)"
