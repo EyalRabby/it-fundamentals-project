@@ -44,6 +44,19 @@ To be written from `data/findings.json` once `analyse.sh` exists.
 
  **The hourly cron jobs failed to collect data** (producing empty 34-byte files) due to an incorrect working directory path in crontab. We updated the cron entry to point to the project root and added logging.
 
+
+- **Divergent branches and existing `raw/` files during `git pull --rebase`:** The local server `main` branch and `origin/main` had diverged, and existing files in `raw/2026-12-04` and `raw/2026-12-05` blocked checkout. We stashed local changes, temporarily moved conflicting `raw/` directories to a backup folder, completed `git pull --rebase`, and restored the sample files into `raw/`.
+  
+- **Hardcoded `PROJECT_DIR` (`/home/liag/...`):** Running on the remote server (`lia.golding@194.153.101.137`) failed with a permission error when attempting to create directories under `/home/liag`. We updated `PROJECT_DIR` in `bin/collect.sh` to resolve dynamically relative to the script location.
+- 
+- **Network resilience and file validation:** Added `curl` retry, retry-delay, max-time, and `User-Agent` flags, wrote responses outside `raw/` first, and validated HTTP status and content integrity before moving files into `raw/YYYY-mm-dd/`.
+- 
+- **Pending checks:** Verify that scheduled hourly `cron` runs (`0 * * * *`) populate `cron.log` cleanly with no missing intervals or unexpected file sizes.
+
+
 ## 6. What we would do differently
 
 To be completed at the end of the semester.
+
+## AI Usage & Workflow
+- **AI prompt & workflow used:** Used an AI assistant to send commands one by one with a clear explanation of what each command does, and waited for the actual terminal output before moving to the next step so errors and edge cases were caught immediately rather than overlooked.
