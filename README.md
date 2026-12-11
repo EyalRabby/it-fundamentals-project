@@ -20,10 +20,12 @@ From the project root:
 bin/collect.sh      # one round -> raw/YYYY-mm-dd/HHMM.json.gz (UTC)
 ```
 
-Hourly cron entry (to be set up in week 4):
+Each round downloads the OpenRouter providers of each of the 10 tracked models and the Hugging Face router list, and saves them as one compressed file. Once a day it also saves `modelsdev.json.gz` and `infercpi.json.gz` in the same day folder. Every `curl` call uses `--retry`, `--retry-delay`, `--max-time` and a `--user-agent` that names the project. A download is kept only if it returns HTTP 200 and valid, non-empty JSON. Files are built and checked (`gzip -t`) in a temporary folder outside `raw/` and only then moved into `raw/` with `mv`. A source that fails is saved as `null` and listed in the file's `errors` field; if every hourly source fails, no file is written and the script exits with 1.
+
+Hourly cron entry on the course server (`194.153.101.137`):
 
 ```
-5 * * * * cd /path/to/project && bin/collect.sh >> collect.log 2>&1
+0 * * * * cd $HOME/it-fundamentals-project && ./bin/collect.sh >> $HOME/it-fundamentals-project/cron.log 2>&1
 ```
 
 Requires `curl`, `jq` and `gzip`.
@@ -42,15 +44,14 @@ To be written from `data/findings.json` once `analyse.sh` exists.
 
 **Manual samples used different addresses.** The manual samples saved the OpenRouter model catalog and the Hugging Face trending list, not the per-provider addresses approved in our proposal, so they contain no availability data. `bin/collect.sh` collects the approved addresses.
 
- **The hourly cron jobs failed to collect data** (producing empty 34-byte files) due to an incorrect working directory path in crontab. We updated the cron entry to point to the project root and added logging.
+**The hourly cron jobs failed to collect data, and we deleted the empty files (5 December 2026).** The hourly cron runs produced empty 34-byte files (`raw/2026-12-05/0000.json.gz` to `1200.json.gz`, and test runs `1216` to `1227`). *Cause:* an incorrect working directory path in crontab. *Fix:* we updated the cron entry to point to the project root and added logging. *What we did wrong:* in commit `031e441` we deleted these 22 empty files from `raw/`. The contract does not allow deleting files from `raw/`, even empty ones: a gap should stay visible as a gap. We did not restore them, because that would be another manual change to `raw/`. From now on, `collect.sh` never writes an empty or invalid file into `raw/`, so this cannot happen again.
+
+**`collect.sh` rewrite changed what we collect (10 December 2026).** While adding the Homework 6 hardening (retries, time limit, user agent, HTTP 200 check, temp file then `mv`), the script was also rewritten to download the general model catalogs (`openrouter.ai/api/v1/models`, `huggingface.co/api/models`) instead of the per-model `/endpoints` addresses and `router.huggingface.co`, so it lost the providers' availability (`uptime_last_30m`, `status`). It also stopped collecting models.dev and InferCPI, used local time instead of UTC, saved two uncompressed files per round instead of one `HHMM.json.gz`, and had a hard-coded `/home/liag` path. *How we saw it:* reviewing the change against `SOURCE.md` and the contract. *Fix:* we restored the approved sources, UTC, one compressed file per round and relative paths, and kept all the hardening. *Why this fix:* `SOURCE.md` defines what each file must contain, and our research question needs the availability fields. Rounds collected with the rewritten script (if any) stay in `raw/` as they are.
 
 
 - **Divergent branches and existing `raw/` files during `git pull --rebase`:** The local server `main` branch and `origin/main` had diverged, and existing files in `raw/2026-12-04` and `raw/2026-12-05` blocked checkout. We stashed local changes, temporarily moved conflicting `raw/` directories to a backup folder, completed `git pull --rebase`, and restored the sample files into `raw/`.
-  
 - **Hardcoded `PROJECT_DIR` (`/home/liag/...`):** Running on the remote server (`lia.golding@194.153.101.137`) failed with a permission error when attempting to create directories under `/home/liag`. We updated `PROJECT_DIR` in `bin/collect.sh` to resolve dynamically relative to the script location.
-- 
 - **Network resilience and file validation:** Added `curl` retry, retry-delay, max-time, and `User-Agent` flags, wrote responses outside `raw/` first, and validated HTTP status and content integrity before moving files into `raw/YYYY-mm-dd/`.
-- 
 - **Pending checks:** Verify that scheduled hourly `cron` runs (`0 * * * *`) populate `cron.log` cleanly with no missing intervals or unexpected file sizes.
 
 
@@ -60,3 +61,4 @@ To be completed at the end of the semester.
 
 ## AI Usage & Workflow
 - **AI prompt & workflow used:** Used an AI assistant to send commands one by one with a clear explanation of what each command does, and waited for the actual terminal output before moving to the next step so errors and edge cases were caught immediately rather than overlooked.
+- **`collect.sh` fix (11 December 2026):** Eyal used Claude (Anthropic) to compare the rewritten `collect.sh` with `SOURCE.md`, the contract and Homework 6, and to draft the merged script and the README entries above. Eyal reviewed and approved the changes before they were pushed. The script was tested with simulated responses (success, HTTP 500, empty body, no network).
