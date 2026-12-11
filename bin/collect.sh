@@ -121,9 +121,9 @@ COMBINED_FILE="${TMP_DIR}/combined.json"
 jq -n \
   --arg collected_utc "$COLLECTED_UTC" \
   --slurpfile hf "$HF_FILE" \
-  --slurpfile or "$OR_FILE" \
+  --slurpfile openrouter "$OR_FILE" \
   --slurpfile errors "$ERRORS_FILE" \
-  '{collected_utc: $collected_utc, huggingface: $hf[0], openrouter: $or[0], errors: $errors[0]}' \
+  '{collected_utc: $collected_utc, huggingface: $hf[0], openrouter: $openrouter[0], errors: $errors[0]}' \
   > "$COMBINED_FILE" || { echo "ERROR: could not build the round file" >&2; exit 1; }
 
 publish "$COMBINED_FILE" "$OUT_FILE" || { echo "ERROR: could not write $OUT_FILE" >&2; exit 1; }
