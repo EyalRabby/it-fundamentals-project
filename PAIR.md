@@ -13,3 +13,5 @@ HW 4: Completed by Lia (Eyal was away on miluim).
 HW 5: Completed by Lia (Eyal was away on miluim).
 
 HW 6: Implemented by Lia (while Eyal was away on miluim), with Eyal performing final debugging upon his return.
+
+HW 7: Eyal wrote `bin/normalise.sh` and `bin/gaps.sh` and the matching README and SOURCE.md updates, with help from an AI assistant (Claude), and reviewed and tested them before committing.
