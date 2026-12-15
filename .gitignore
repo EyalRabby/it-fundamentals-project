@@ -1,0 +1,4 @@
+# rebuilt from raw/ by bin/normalise.sh; about 110 MB after ten weeks, over GitHub's 100 MB limit
+data/dataset.csv
+# cron output on the server
+cron.log
