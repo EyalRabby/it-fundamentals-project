@@ -1,0 +1,49 @@
+== 1. Size of one sample (all four files)
+raw/2026-11-15/2115  total=7913542 B  gzip=809948 B  (models.dev alone: 6705080 B)
+raw/2026-11-16/1050  total=7929878 B  gzip=812914 B  (models.dev alone: 6712066 B)
+raw/2026-11-17/1516  total=7965419 B  gzip=818852 B  (models.dev alone: 6750163 B)
+raw/2026-11-19/1137  total=8105118 B  gzip=828627 B  (models.dev alone: 6824700 B)
+
+== 2. OpenRouter catalog: number of models, new models, price changes
+raw/2026-11-15/2115  models=467
+raw/2026-11-16/1050  models=468  new=1  removed=0  price_changed=18
+raw/2026-11-17/1516  models=470  new=2  removed=0  price_changed=14
+raw/2026-11-19/1137  models=480  new=10  removed=0  price_changed=23
+New model ids, first to last sample:
+  google/gemini-4-neon
+  google/gemini-4-neon:batch
+  openai/gpt-6.2-astra-pro
+  openai/gpt-6.2-astra-pro:batch
+  openai/gpt-6.2-astra
+  openai/gpt-6.2-astra:batch
+  openai/gpt-6.2-sol-pro
+  openai/gpt-6.2-sol-pro:batch
+  openai/gpt-6.2-sol
+  openai/gpt-6.2-sol:batch
+  tencent/hy4-flash
+  qwen/qwen4-max
+  z-ai/glm-5.2:batch
+
+== 3. openai/gpt-oss-120b: catalog price on OpenRouter (USD per 1M tokens)
+raw/2026-11-15/2115  input=0.15  output=0.6  cache_read=0.075
+raw/2026-11-16/1050  input=0.15  output=0.6  cache_read=0.075
+raw/2026-11-17/1516  input=0.15  output=0.6  cache_read=0.075
+raw/2026-11-19/1137  input=0.15  output=0.6  cache_read=0.075
+
+== 4. models.dev: entries for gpt-oss-120b, and a few list prices (USD per 1M)
+raw/2026-11-15/2115  providers_in_file=326  entries=109  distinct_providers=80  groq=0.15  deepinfra=0.037  llmgateway=0.05
+raw/2026-11-16/1050  providers_in_file=326  entries=109  distinct_providers=80  groq=0.15  deepinfra=0.037  llmgateway=0.05
+raw/2026-11-17/1516  providers_in_file=326  entries=109  distinct_providers=80  groq=0.15  deepinfra=0.037  llmgateway=0.0475
+raw/2026-11-19/1137  providers_in_file=326  entries=109  distinct_providers=80  groq=0.15  deepinfra=0.037  llmgateway=0.0291
+
+== 5. Hugging Face trending list: gpt-oss-120b popularity
+raw/2026-11-15/2115  likes=5522  trendingScore=20  downloads_30d=2418465
+raw/2026-11-16/1050  likes=5525  trendingScore=21  downloads_30d=2418465
+raw/2026-11-17/1516  likes=5531  trendingScore=22  downloads_30d=2416070
+raw/2026-11-19/1137  likes=5543  trendingScore=22  downloads_30d=2402269
+
+== 6. InferCPI: H100 SXM rental price on the spot market (USD per GPU-hour)
+raw/2026-11-15/2115  median=2.269  p10=1.801  value_date=2026-11-15
+raw/2026-11-16/1050  median=2.269  p10=1.801  value_date=2026-11-15
+raw/2026-11-17/1516  median=2.202  p10=1.668  value_date=2026-11-16
+raw/2026-11-19/1137  median=3.126  p10=1.735  value_date=2026-11-18
