@@ -35,15 +35,22 @@ Then, from the project root:
 ```
 bin/normalise.sh    # all rounds in raw/ -> data/dataset.csv (deletes the old file first)
 bin/gaps.sh         # prints every hourly round missing from raw/, "YYYY-mm-dd HH:00 UTC"
+bin/analyse.sh      # data/dataset.csv -> data/findings.json (run normalise.sh first)
 ```
 
 `normalise.sh` takes no arguments and gives the same `data/dataset.csv` every time it runs on the same `raw/`: it deletes the old file, reads each hourly `raw/YYYY-mm-dd/HHMM.json.gz` round plus the daily `modelsdev.json.gz` and `infercpi.json.gz` files with `jq`, writes one CSV row per offer (columns in `SOURCE.md`, section 3), and sorts the rows with `sort` under `LC_ALL=C` so the order does not depend on the machine. The header is always the first line. The manual samples of 15-19 November are not read (see `SOURCE.md`, section 7). A round file that is empty or unreadable is skipped with a warning on stderr, and the script still exits 0. `data/dataset.csv` is not committed (about 110 MB after ten weeks, above GitHub's 100 MB file limit); it is rebuilt from `raw/`.
 
 `gaps.sh` compares the rounds in `raw/` with the cron schedule (`0 * * * *`, every hour, since the first hourly cron round on 3 December 2026 15:00 UTC) and prints each hour that has no usable round, as `YYYY-mm-dd HH:00 UTC`, with `(empty file)` added when the hour's only file has no content. A round written a minute or two late still counts for its hour. The current hour is only checked 10 minutes after it starts.
 
+`analyse.sh` answers our questions with `awk` and `jq`. A provider's price is its cheapest standard offer (budget offers such as `flex` and `spot`, and premium ones such as `fast`, are kept apart). Prices are compared only within the same round, or the same day for list prices, and anything seen in fewer than 24 rounds is left out.
+
 ## 4. Findings
 
-To be written from `data/findings.json` once `analyse.sh` exists.
+From `data/findings.json` (the Fireworks tier match and the two-halves comparison were checked separately on `dataset.csv`), 22 November to 24 December 2026 (OpenRouter data up to 20 December, see section 5). Prices are output prices; reliability is the mean one-day uptime on OpenRouter.
+
+* **Is the cheapest provider the least reliable?** Usually not, but it is often below average. It was the least reliable for 1 of 10 models, and below the median uptime for 7 of 10. Price and uptime are only weakly related (median rank correlation 0.24). Within the same provider, budget offers had 98.99% uptime and standard offers 99.68%.
+* **Do prices differ between the marketplaces?** Almost never: 200 of 205 provider and model pairs had the same median price on both. The other 5 are all Fireworks, whose Hugging Face price mostly equals its half-price budget offers on OpenRouter. Compared with the providers' own list prices, OpenRouter was the same for 81 of 108 pairs, cheaper for 22 and dearer for 5.
+* **When does availability drop?** No clear pattern yet. The hourly means differ by only 0.5 percentage points (lowest at 10:00 UTC, highest at 19:00), and the worst hours were different in the two halves of the period.
 
 ## 5. What broke and how we handled it
 
@@ -79,3 +86,4 @@ To be completed at the end of the semester.
 - **`collect.sh` fix (11 December 2026):** Eyal used Claude (Anthropic) to compare the rewritten `collect.sh` with `SOURCE.md`, the contract and Homework 6, and to draft the merged script and the README entries above. Eyal reviewed and approved the changes before they were pushed. It was tested by running it on the course server in a clean clone (the expected files were written and checked), and then by cron's hourly runs, which are all present from 11 December 15:00 UTC.
 - **`normalise.sh` and `gaps.sh` (HW7, December 2026):** Eyal used Claude to draft both scripts from `SOURCE.md` and the Homework 7 questions, and to update this README and `SOURCE.md`. Claude then ran both scripts on a copy of the course server's `raw/` (214 usable rounds) and found problems that were fixed: duplicate models.dev rows, a provider name that differs between the marketplaces (`zai-org` and `z-ai`), scripts that stopped on an empty round file or counted it as present, and a wrong cron start date in `gaps.sh`. Eyal copied the data from the server and reviewed the results: `normalise.sh` run twice gives the identical file, and the output of `gaps.sh` matches an independent check. Every number in `SOURCE.md`, section 6, comes from these runs.
 - **OpenRouter block on the course server (24 December 2026):** Eyal used claude to check the data integrity, and writing the code to fix the issue. 
+- **`analyse.sh` (HW8, December 2026):** Eyal used Claude to write the script and draft the findings above. The numbers come from running the script on our data, and a separate Python calculation gave the same results.
