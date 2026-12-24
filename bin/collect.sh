@@ -37,15 +37,33 @@ trap 'rm -rf "$TMP_DIR"' EXIT
 ERR_LOG="${TMP_DIR}/errors.log"
 : > "$ERR_LOG"
 
+# Optional: with SKIP_HOSTS_BLOCK=1, a site that /etc/hosts points to 0.0.0.0 is looked up
+# in DNS instead, and curl gets the real address through --resolve. The certificate is still
+# checked against the site's name. Off by default. See README.md, section 5.
+SKIP_HOSTS_BLOCK="${SKIP_HOSTS_BLOCK:-0}"
+DNS_SERVER="1.1.1.1"
+
+# real_address HOST: prints HOST's IPv4 address from DNS if /etc/hosts blocks it, else nothing.
+real_address() {
+  [ "$SKIP_HOSTS_BLOCK" = "1" ] || return 0
+  awk -v h="$1" '$1 == "0.0.0.0" { for (i = 2; i <= NF; i++) if ($i == h) found = 1 }
+                 END { exit !found }' /etc/hosts || return 0
+  dig +short +time=5 +tries=2 A "$1" "@${DNS_SERVER}" 2>/dev/null \
+    | grep -E '^[0-9]+(\.[0-9]+){3}$' | head -1
+}
+
 # fetch URL LABEL OUT_FILE
 # Downloads URL into OUT_FILE. Returns 0 only for HTTP 200 with a non-empty, valid JSON body.
 fetch() {
-  local url="$1" label="$2" out="$3" http_code
+  local url="$1" label="$2" out="$3" http_code host ip
+  host="${url#https://}"; host="${host%%/*}"
+  ip="$(real_address "$host")"
   http_code=$(curl -sS \
     --retry 3 \
     --retry-delay 2 \
     --max-time 60 \
     --user-agent "$USER_AGENT" \
+    ${ip:+--resolve "${host}:443:${ip}"} \
     -o "$out" \
     -w "%{http_code}" \
     "$url" 2>>"$ERR_LOG") || true
