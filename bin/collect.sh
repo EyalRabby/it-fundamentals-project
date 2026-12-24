@@ -37,10 +37,10 @@ trap 'rm -rf "$TMP_DIR"' EXIT
 ERR_LOG="${TMP_DIR}/errors.log"
 : > "$ERR_LOG"
 
-# Optional: with SKIP_HOSTS_BLOCK=1, a site that /etc/hosts points to 0.0.0.0 is looked up
+# With SKIP_HOSTS_BLOCK=1 (the default), a site that /etc/hosts points to 0.0.0.0 is looked up
 # in DNS instead, and curl gets the real address through --resolve. The certificate is still
-# checked against the site's name. Off by default. See README.md, section 5.
-SKIP_HOSTS_BLOCK="${SKIP_HOSTS_BLOCK:-0}"
+# checked against the site's name. Set it to 0 to turn this off. See README.md, section 5.
+SKIP_HOSTS_BLOCK="${SKIP_HOSTS_BLOCK:-1}"
 DNS_SERVER="1.1.1.1"
 
 # real_address HOST: prints HOST's IPv4 address from DNS if /etc/hosts blocks it, else nothing.
