@@ -1,0 +1,5959 @@
+{
+  "period": {
+    "first_sample_utc": "2026-11-22T15:48:05Z",
+    "last_sample_utc": "2026-12-24T16:05:01Z",
+    "rows": 197445
+  },
+  "method": {
+    "price": "cheapest standard-tier output price, USD per million tokens",
+    "reliability": "mean uptime over the last day (OpenRouter)",
+    "min_rounds": 24,
+    "same_price_within_pct": 1
+  },
+  "summary": {
+    "models": 10,
+    "models_where_cheapest_is_least_reliable": 1,
+    "models_where_cheapest_is_at_or_above_median_uptime": 3,
+    "models_where_cheapest_third_is_less_reliable_than_dearest_third": 7,
+    "median_price_uptime_rank_correlation": 0.23,
+    "price_gaps": {
+      "huggingface_vs_list": {
+        "pairs": 92,
+        "same_price": 65,
+        "first_is_dearer": 3,
+        "first_is_cheaper": 24
+      },
+      "openrouter_vs_huggingface": {
+        "pairs": 206,
+        "same_price": 201,
+        "first_is_dearer": 5,
+        "first_is_cheaper": 0
+      },
+      "openrouter_vs_list": {
+        "pairs": 108,
+        "same_price": 81,
+        "first_is_dearer": 5,
+        "first_is_cheaper": 22
+      }
+    },
+    "worst_hour_utc": 10,
+    "best_hour_utc": 19,
+    "hour_range_pct_points": 0.498
+  },
+  "price_vs_reliability": [
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "providers": 47,
+      "cheapest_provider": "tenstorrent",
+      "cheapest_price": 0.2498,
+      "cheapest_uptime_pct": 99.47,
+      "least_reliable_provider": "sailresearch",
+      "least_reliable_price": 0.2517,
+      "least_reliable_uptime_pct": 88.23,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 42,
+      "median_uptime_pct": 99.94,
+      "cheapest_third_uptime_pct": 99.07,
+      "dearest_third_uptime_pct": 99.77,
+      "price_uptime_rank_correlation": 0.24,
+      "offers": [
+        {
+          "provider": "tenstorrent",
+          "rounds": 322,
+          "price": 0.2498,
+          "uptime_pct": 99.47
+        },
+        {
+          "provider": "ambient",
+          "rounds": 327,
+          "price": 0.25,
+          "uptime_pct": 99.59
+        },
+        {
+          "provider": "sailresearch",
+          "rounds": 327,
+          "price": 0.2517,
+          "uptime_pct": 88.23
+        },
+        {
+          "provider": "cohere",
+          "rounds": 327,
+          "price": 0.2708,
+          "uptime_pct": 99.63
+        },
+        {
+          "provider": "relace",
+          "rounds": 327,
+          "price": 0.2797,
+          "uptime_pct": 99.72
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 327,
+          "price": 0.294,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "pearlresearch",
+          "rounds": 327,
+          "price": 0.3,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "cloudflare",
+          "rounds": 327,
+          "price": 0.3009,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "modelrun",
+          "rounds": 245,
+          "price": 0.3127,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "stepfun",
+          "rounds": 229,
+          "price": 0.3231,
+          "uptime_pct": 99.67
+        },
+        {
+          "provider": "streamlake",
+          "rounds": 327,
+          "price": 0.3582,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "paretoinference",
+          "rounds": 245,
+          "price": 0.3588,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "hyperbolic",
+          "rounds": 111,
+          "price": 0.4154,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "river",
+          "rounds": 327,
+          "price": 0.48,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "wafer",
+          "rounds": 327,
+          "price": 0.4988,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "reka",
+          "rounds": 327,
+          "price": 0.5043,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "morph",
+          "rounds": 270,
+          "price": 0.52,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "alibaba",
+          "rounds": 327,
+          "price": 0.5457,
+          "uptime_pct": 99.94
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 327,
+          "price": 0.6,
+          "uptime_pct": 99.73
+        },
+        {
+          "provider": "inferencenet",
+          "rounds": 327,
+          "price": 0.6052,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "ionstream",
+          "rounds": 238,
+          "price": 0.62,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "primalabs",
+          "rounds": 316,
+          "price": 0.6205,
+          "uptime_pct": 99.65
+        },
+        {
+          "provider": "anyscale",
+          "rounds": 126,
+          "price": 0.6234,
+          "uptime_pct": 99.83
+        },
+        {
+          "provider": "baidu",
+          "rounds": 327,
+          "price": 0.6776,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "doubleword",
+          "rounds": 325,
+          "price": 0.6943,
+          "uptime_pct": 99.89
+        },
+        {
+          "provider": "primeintellect",
+          "rounds": 327,
+          "price": 0.7027,
+          "uptime_pct": 98.28
+        },
+        {
+          "provider": "deepseek",
+          "rounds": 194,
+          "price": 0.7052,
+          "uptime_pct": 99.85
+        },
+        {
+          "provider": "venice",
+          "rounds": 327,
+          "price": 0.7556,
+          "uptime_pct": 99.83
+        },
+        {
+          "provider": "particleai",
+          "rounds": 327,
+          "price": 0.7751,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "digitalocean",
+          "rounds": 327,
+          "price": 0.7795,
+          "uptime_pct": 99.77
+        },
+        {
+          "provider": "inceptron",
+          "rounds": 327,
+          "price": 0.7966,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "makora",
+          "rounds": 327,
+          "price": 0.7988,
+          "uptime_pct": 98.38
+        },
+        {
+          "provider": "crusoe",
+          "rounds": 327,
+          "price": 0.8767,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "featherless",
+          "rounds": 198,
+          "price": 0.9,
+          "uptime_pct": 98.48
+        },
+        {
+          "provider": "modal",
+          "rounds": 327,
+          "price": 1,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 327,
+          "price": 1.0954,
+          "uptime_pct": 99.82
+        },
+        {
+          "provider": "krea",
+          "rounds": 26,
+          "price": 1.1254,
+          "uptime_pct": 98.84
+        },
+        {
+          "provider": "inworld",
+          "rounds": 75,
+          "price": 1.1872,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "nebius",
+          "rounds": 327,
+          "price": 1.1971,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "confidentialai",
+          "rounds": 124,
+          "price": 1.2,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "fireworks",
+          "rounds": 327,
+          "price": 1.2,
+          "uptime_pct": 99.65
+        },
+        {
+          "provider": "google",
+          "rounds": 326,
+          "price": 1.2,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "mistral",
+          "rounds": 327,
+          "price": 1.2,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "nearai",
+          "rounds": 327,
+          "price": 1.2,
+          "uptime_pct": 99.85
+        },
+        {
+          "provider": "parasail",
+          "rounds": 327,
+          "price": 1.2,
+          "uptime_pct": 99.94
+        },
+        {
+          "provider": "together",
+          "rounds": 327,
+          "price": 1.2,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "baseten",
+          "rounds": 327,
+          "price": 1.2156,
+          "uptime_pct": 100
+        }
+      ]
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it",
+      "providers": 16,
+      "cheapest_provider": "chutes",
+      "cheapest_price": 0.1344,
+      "cheapest_uptime_pct": 97.49,
+      "least_reliable_provider": "chutes",
+      "least_reliable_price": 0.1344,
+      "least_reliable_uptime_pct": 97.49,
+      "cheapest_is_least_reliable": true,
+      "cheapest_reliability_rank": 16,
+      "median_uptime_pct": 99.83,
+      "cheapest_third_uptime_pct": 99.27,
+      "dearest_third_uptime_pct": 99.82,
+      "price_uptime_rank_correlation": 0.45,
+      "offers": [
+        {
+          "provider": "chutes",
+          "rounds": 294,
+          "price": 0.1344,
+          "uptime_pct": 97.49
+        },
+        {
+          "provider": "darkbloom",
+          "rounds": 328,
+          "price": 0.138,
+          "uptime_pct": 99.26
+        },
+        {
+          "provider": "nextbit",
+          "rounds": 328,
+          "price": 0.2328,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "akashml",
+          "rounds": 328,
+          "price": 0.24,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "makora",
+          "rounds": 328,
+          "price": 0.2544,
+          "uptime_pct": 99.72
+        },
+        {
+          "provider": "ionet",
+          "rounds": 328,
+          "price": 0.2642,
+          "uptime_pct": 99.77
+        },
+        {
+          "provider": "cloudflare",
+          "rounds": 328,
+          "price": 0.3,
+          "uptime_pct": 99.89
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 328,
+          "price": 0.3,
+          "uptime_pct": 99.44
+        },
+        {
+          "provider": "inworld",
+          "rounds": 28,
+          "price": 0.3315,
+          "uptime_pct": 99.46
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 328,
+          "price": 0.34,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "primeintellect",
+          "rounds": 328,
+          "price": 0.3503,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 204,
+          "price": 0.4,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "parasail",
+          "rounds": 328,
+          "price": 0.4,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 328,
+          "price": 0.4,
+          "uptime_pct": 99.66
+        },
+        {
+          "provider": "venice",
+          "rounds": 61,
+          "price": 0.4,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "google",
+          "rounds": 328,
+          "price": 0.6,
+          "uptime_pct": 99.45
+        }
+      ]
+    },
+    {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "providers": 6,
+      "cheapest_provider": "parasail",
+      "cheapest_price": 0.5,
+      "cheapest_uptime_pct": 99.63,
+      "least_reliable_provider": "akashml",
+      "least_reliable_price": 0.52,
+      "least_reliable_uptime_pct": 98.83,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 5,
+      "median_uptime_pct": 99.97,
+      "cheapest_third_uptime_pct": 99.23,
+      "dearest_third_uptime_pct": 99.99,
+      "price_uptime_rank_correlation": 0.77,
+      "offers": [
+        {
+          "provider": "parasail",
+          "rounds": 328,
+          "price": 0.5,
+          "uptime_pct": 99.63
+        },
+        {
+          "provider": "akashml",
+          "rounds": 328,
+          "price": 0.52,
+          "uptime_pct": 98.83
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 328,
+          "price": 0.71,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 328,
+          "price": 0.72,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "groq",
+          "rounds": 328,
+          "price": 0.79,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "cloudflare",
+          "rounds": 328,
+          "price": 2.253,
+          "uptime_pct": 99.98
+        }
+      ]
+    },
+    {
+      "model": "moonshotai/kimi-k3",
+      "providers": 21,
+      "cheapest_provider": "relace",
+      "cheapest_price": 7.7473,
+      "cheapest_uptime_pct": 98.98,
+      "least_reliable_provider": "chutes",
+      "least_reliable_price": 9.5,
+      "least_reliable_uptime_pct": 97.92,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 18,
+      "median_uptime_pct": 99.88,
+      "cheapest_third_uptime_pct": 99.55,
+      "dearest_third_uptime_pct": 99.71,
+      "price_uptime_rank_correlation": -0.16,
+      "offers": [
+        {
+          "provider": "relace",
+          "rounds": 256,
+          "price": 7.7473,
+          "uptime_pct": 98.98
+        },
+        {
+          "provider": "chutes",
+          "rounds": 328,
+          "price": 9.5,
+          "uptime_pct": 97.92
+        },
+        {
+          "provider": "wafer",
+          "rounds": 328,
+          "price": 9.6064,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "particleai",
+          "rounds": 105,
+          "price": 11.39,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "inferactvllm",
+          "rounds": 25,
+          "price": 11.888,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "digitalocean",
+          "rounds": 328,
+          "price": 12.95,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 328,
+          "price": 14.25,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "kt",
+          "rounds": 328,
+          "price": 14.9817,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 98.86
+        },
+        {
+          "provider": "baseten",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "fireworks",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "modal",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "moonshotai",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 99.41
+        },
+        {
+          "provider": "nebius",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 98.31
+        },
+        {
+          "provider": "parasail",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 99.78
+        },
+        {
+          "provider": "river",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 99.68
+        },
+        {
+          "provider": "together",
+          "rounds": 328,
+          "price": 15,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "inferencenet",
+          "rounds": 328,
+          "price": 15.75,
+          "uptime_pct": 99.79
+        },
+        {
+          "provider": "makora",
+          "rounds": 326,
+          "price": 16.3006,
+          "uptime_pct": 99.9
+        },
+        {
+          "provider": "sailresearch",
+          "rounds": 328,
+          "price": 16.58,
+          "uptime_pct": 99.5
+        },
+        {
+          "provider": "alibaba",
+          "rounds": 328,
+          "price": 17.2431,
+          "uptime_pct": 99.44
+        }
+      ]
+    },
+    {
+      "model": "moonshotai/kimi-k3.1-pro",
+      "providers": 31,
+      "cheapest_provider": "ornn",
+      "cheapest_price": 5.0179,
+      "cheapest_uptime_pct": 99.73,
+      "least_reliable_provider": "akashml",
+      "least_reliable_price": 10,
+      "least_reliable_uptime_pct": 95.13,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 14,
+      "median_uptime_pct": 99.54,
+      "cheapest_third_uptime_pct": 99.3,
+      "dearest_third_uptime_pct": 99.53,
+      "price_uptime_rank_correlation": 0.22,
+      "offers": [
+        {
+          "provider": "ornn",
+          "rounds": 28,
+          "price": 5.0179,
+          "uptime_pct": 99.73
+        },
+        {
+          "provider": "paretoinference",
+          "rounds": 269,
+          "price": 7,
+          "uptime_pct": 98.41
+        },
+        {
+          "provider": "nexagi",
+          "rounds": 317,
+          "price": 7.2426,
+          "uptime_pct": 99.75
+        },
+        {
+          "provider": "doubleword",
+          "rounds": 325,
+          "price": 7.7334,
+          "uptime_pct": 97.66
+        },
+        {
+          "provider": "inferencenet",
+          "rounds": 327,
+          "price": 7.9623,
+          "uptime_pct": 99.54
+        },
+        {
+          "provider": "relace",
+          "rounds": 327,
+          "price": 8.0712,
+          "uptime_pct": 98.88
+        },
+        {
+          "provider": "ionet",
+          "rounds": 66,
+          "price": 8.0939,
+          "uptime_pct": 99.76
+        },
+        {
+          "provider": "wafer",
+          "rounds": 327,
+          "price": 8.1343,
+          "uptime_pct": 99.37
+        },
+        {
+          "provider": "kt",
+          "rounds": 204,
+          "price": 8.3088,
+          "uptime_pct": 99.94
+        },
+        {
+          "provider": "particleai",
+          "rounds": 323,
+          "price": 8.7298,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "sailresearch",
+          "rounds": 327,
+          "price": 9.3448,
+          "uptime_pct": 98.58
+        },
+        {
+          "provider": "primalabs",
+          "rounds": 316,
+          "price": 9.3718,
+          "uptime_pct": 98.59
+        },
+        {
+          "provider": "makora",
+          "rounds": 327,
+          "price": 9.49,
+          "uptime_pct": 98.79
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 327,
+          "price": 9.5,
+          "uptime_pct": 99.49
+        },
+        {
+          "provider": "digitalocean",
+          "rounds": 327,
+          "price": 9.5,
+          "uptime_pct": 99.8
+        },
+        {
+          "provider": "morph",
+          "rounds": 327,
+          "price": 9.904,
+          "uptime_pct": 99.24
+        },
+        {
+          "provider": "akashml",
+          "rounds": 320,
+          "price": 10,
+          "uptime_pct": 95.13
+        },
+        {
+          "provider": "baseten",
+          "rounds": 325,
+          "price": 10,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "featherless",
+          "rounds": 69,
+          "price": 10,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "fireworks",
+          "rounds": 327,
+          "price": 10,
+          "uptime_pct": 97.98
+        },
+        {
+          "provider": "modal",
+          "rounds": 327,
+          "price": 10,
+          "uptime_pct": 99.64
+        },
+        {
+          "provider": "moonshotai",
+          "rounds": 327,
+          "price": 10,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "nebius",
+          "rounds": 327,
+          "price": 10,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "parasail",
+          "rounds": 251,
+          "price": 10,
+          "uptime_pct": 99.87
+        },
+        {
+          "provider": "reka",
+          "rounds": 325,
+          "price": 10,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "river",
+          "rounds": 327,
+          "price": 10,
+          "uptime_pct": 98.43
+        },
+        {
+          "provider": "together",
+          "rounds": 327,
+          "price": 10,
+          "uptime_pct": 99.13
+        },
+        {
+          "provider": "inferactvllm",
+          "rounds": 202,
+          "price": 10.0149,
+          "uptime_pct": 99.79
+        },
+        {
+          "provider": "alibaba",
+          "rounds": 327,
+          "price": 11.4954,
+          "uptime_pct": 98.87
+        },
+        {
+          "provider": "azure",
+          "rounds": 83,
+          "price": 11.5,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 327,
+          "price": 20,
+          "uptime_pct": 99.26
+        }
+      ]
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "providers": 18,
+      "cheapest_provider": "nearai",
+      "cheapest_price": 0.15,
+      "cheapest_uptime_pct": 99.99,
+      "least_reliable_provider": "together",
+      "least_reliable_price": 0.6,
+      "least_reliable_uptime_pct": 55.78,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 6,
+      "median_uptime_pct": 99.96,
+      "cheapest_third_uptime_pct": 99.89,
+      "dearest_third_uptime_pct": 89.61,
+      "price_uptime_rank_correlation": 0.03,
+      "offers": [
+        {
+          "provider": "nearai",
+          "rounds": 327,
+          "price": 0.15,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "venice",
+          "rounds": 69,
+          "price": 0.15,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 327,
+          "price": 0.17,
+          "uptime_pct": 99.86
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 327,
+          "price": 0.17,
+          "uptime_pct": 99.8
+        },
+        {
+          "provider": "akashml",
+          "rounds": 327,
+          "price": 0.187,
+          "uptime_pct": 99.79
+        },
+        {
+          "provider": "primeintellect",
+          "rounds": 327,
+          "price": 0.2289,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "crusoe",
+          "rounds": 327,
+          "price": 0.25,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "google",
+          "rounds": 327,
+          "price": 0.36,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "digitalocean",
+          "rounds": 327,
+          "price": 0.42,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "baseten",
+          "rounds": 327,
+          "price": 0.5025,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 327,
+          "price": 0.6,
+          "uptime_pct": 99.87
+        },
+        {
+          "provider": "nebius",
+          "rounds": 327,
+          "price": 0.6,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 327,
+          "price": 0.6,
+          "uptime_pct": 96.61
+        },
+        {
+          "provider": "together",
+          "rounds": 297,
+          "price": 0.6,
+          "uptime_pct": 55.78
+        },
+        {
+          "provider": "groq",
+          "rounds": 327,
+          "price": 0.7093,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "cerebras",
+          "rounds": 327,
+          "price": 0.75,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "parasail",
+          "rounds": 327,
+          "price": 0.75,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "sambanova",
+          "rounds": 327,
+          "price": 0.95,
+          "uptime_pct": 85.36
+        }
+      ]
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "providers": 9,
+      "cheapest_provider": "darkbloom",
+      "cheapest_price": 0.085,
+      "cheapest_uptime_pct": 99.3,
+      "least_reliable_provider": "siliconflow",
+      "least_reliable_price": 0.18,
+      "least_reliable_uptime_pct": 96.98,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 7,
+      "median_uptime_pct": 99.63,
+      "cheapest_third_uptime_pct": 99.18,
+      "dearest_third_uptime_pct": 99.77,
+      "price_uptime_rank_correlation": 0.47,
+      "offers": [
+        {
+          "provider": "darkbloom",
+          "rounds": 328,
+          "price": 0.085,
+          "uptime_pct": 99.3
+        },
+        {
+          "provider": "akashml",
+          "rounds": 328,
+          "price": 0.09,
+          "uptime_pct": 98.3
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 328,
+          "price": 0.13,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 328,
+          "price": 0.14,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "parasail",
+          "rounds": 328,
+          "price": 0.15,
+          "uptime_pct": 99.63
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 328,
+          "price": 0.18,
+          "uptime_pct": 96.98
+        },
+        {
+          "provider": "primeintellect",
+          "rounds": 328,
+          "price": 0.2924,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 328,
+          "price": 0.2982,
+          "uptime_pct": 99.33
+        },
+        {
+          "provider": "groq",
+          "rounds": 328,
+          "price": 0.3596,
+          "uptime_pct": 99.99
+        }
+      ]
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "providers": 23,
+      "cheapest_provider": "streamlake",
+      "cheapest_price": 1.05,
+      "cheapest_uptime_pct": 99.39,
+      "least_reliable_provider": "siliconflow",
+      "least_reliable_price": 2.55,
+      "least_reliable_uptime_pct": 94.57,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 20,
+      "median_uptime_pct": 99.85,
+      "cheapest_third_uptime_pct": 99.52,
+      "dearest_third_uptime_pct": 99.1,
+      "price_uptime_rank_correlation": 0.03,
+      "offers": [
+        {
+          "provider": "streamlake",
+          "rounds": 327,
+          "price": 1.05,
+          "uptime_pct": 99.39
+        },
+        {
+          "provider": "chutes",
+          "rounds": 327,
+          "price": 1.2612,
+          "uptime_pct": 98.22
+        },
+        {
+          "provider": "nearai",
+          "rounds": 327,
+          "price": 1.35,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "tenstorrent",
+          "rounds": 327,
+          "price": 1.4012,
+          "uptime_pct": 99.84
+        },
+        {
+          "provider": "cerebras",
+          "rounds": 327,
+          "price": 1.49,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "darkbloom",
+          "rounds": 327,
+          "price": 1.5,
+          "uptime_pct": 99.24
+        },
+        {
+          "provider": "reka",
+          "rounds": 327,
+          "price": 1.5083,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "modelrun",
+          "rounds": 262,
+          "price": 1.6223,
+          "uptime_pct": 99.91
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 327,
+          "price": 1.875,
+          "uptime_pct": 99.78
+        },
+        {
+          "provider": "ionstream",
+          "rounds": 123,
+          "price": 1.95,
+          "uptime_pct": 99.9
+        },
+        {
+          "provider": "wafer",
+          "rounds": 326,
+          "price": 1.96,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "akashml",
+          "rounds": 327,
+          "price": 1.98,
+          "uptime_pct": 99.82
+        },
+        {
+          "provider": "crusoe",
+          "rounds": 92,
+          "price": 2,
+          "uptime_pct": 99.5
+        },
+        {
+          "provider": "pearlresearch",
+          "rounds": 265,
+          "price": 2,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "river",
+          "rounds": 325,
+          "price": 2,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "primeintellect",
+          "rounds": 327,
+          "price": 2.1769,
+          "uptime_pct": 99.77
+        },
+        {
+          "provider": "parasail",
+          "rounds": 327,
+          "price": 2.2,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "modal",
+          "rounds": 327,
+          "price": 2.3,
+          "uptime_pct": 99.93
+        },
+        {
+          "provider": "alibaba",
+          "rounds": 327,
+          "price": 2.55,
+          "uptime_pct": 99.8
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 327,
+          "price": 2.55,
+          "uptime_pct": 94.57
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 327,
+          "price": 2.6262,
+          "uptime_pct": 99.6
+        },
+        {
+          "provider": "nebius",
+          "rounds": 327,
+          "price": 3,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "cloudflare",
+          "rounds": 327,
+          "price": 3.2,
+          "uptime_pct": 99.85
+        }
+      ]
+    },
+    {
+      "model": "z-ai/glm-5.3",
+      "providers": 36,
+      "cheapest_provider": "relace",
+      "cheapest_price": 1.3387,
+      "cheapest_uptime_pct": 99.94,
+      "least_reliable_provider": "featherless",
+      "least_reliable_price": 4.3937,
+      "least_reliable_uptime_pct": 94.29,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 19,
+      "median_uptime_pct": 99.94,
+      "cheapest_third_uptime_pct": 99.73,
+      "dearest_third_uptime_pct": 99.11,
+      "price_uptime_rank_correlation": -0.04,
+      "offers": [
+        {
+          "provider": "relace",
+          "rounds": 327,
+          "price": 1.3387,
+          "uptime_pct": 99.94
+        },
+        {
+          "provider": "wafer",
+          "rounds": 327,
+          "price": 1.4009,
+          "uptime_pct": 99.75
+        },
+        {
+          "provider": "pearlresearch",
+          "rounds": 325,
+          "price": 1.5,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "nexagi",
+          "rounds": 152,
+          "price": 1.54,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "decart",
+          "rounds": 327,
+          "price": 1.7948,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "cloudflare",
+          "rounds": 327,
+          "price": 1.8032,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "modelrun",
+          "rounds": 262,
+          "price": 1.8366,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 327,
+          "price": 1.9,
+          "uptime_pct": 99.85
+        },
+        {
+          "provider": "doubleword",
+          "rounds": 327,
+          "price": 1.9781,
+          "uptime_pct": 99.75
+        },
+        {
+          "provider": "ionstream",
+          "rounds": 25,
+          "price": 2.16,
+          "uptime_pct": 98.44
+        },
+        {
+          "provider": "tenstorrent",
+          "rounds": 325,
+          "price": 2.4895,
+          "uptime_pct": 99.15
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 327,
+          "price": 2.5,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "inceptron",
+          "rounds": 327,
+          "price": 2.6204,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "makora",
+          "rounds": 325,
+          "price": 2.704,
+          "uptime_pct": 99.83
+        },
+        {
+          "provider": "digitalocean",
+          "rounds": 327,
+          "price": 2.86,
+          "uptime_pct": 99.86
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 327,
+          "price": 3,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "reka",
+          "rounds": 325,
+          "price": 3,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "sailresearch",
+          "rounds": 327,
+          "price": 3,
+          "uptime_pct": 99.5
+        },
+        {
+          "provider": "inferencenet",
+          "rounds": 327,
+          "price": 3.3234,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "cohere",
+          "rounds": 327,
+          "price": 3.5,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "alibaba",
+          "rounds": 327,
+          "price": 3.74,
+          "uptime_pct": 99.87
+        },
+        {
+          "provider": "crusoe",
+          "rounds": 327,
+          "price": 3.744,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "friendli",
+          "rounds": 327,
+          "price": 3.96,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "together",
+          "rounds": 327,
+          "price": 4.104,
+          "uptime_pct": 99.89
+        },
+        {
+          "provider": "featherless",
+          "rounds": 280,
+          "price": 4.3937,
+          "uptime_pct": 94.29
+        },
+        {
+          "provider": "akashml",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "fireworks",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 99.85
+        },
+        {
+          "provider": "mistral",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 99.85
+        },
+        {
+          "provider": "modal",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "nebius",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 99.77
+        },
+        {
+          "provider": "parasail",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 99.94
+        },
+        {
+          "provider": "sambanova",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 96.45
+        },
+        {
+          "provider": "venice",
+          "rounds": 61,
+          "price": 4.4,
+          "uptime_pct": 99.3
+        },
+        {
+          "provider": "zai",
+          "rounds": 327,
+          "price": 4.4,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "baseten",
+          "rounds": 327,
+          "price": 4.4363,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "amazonbedrock",
+          "rounds": 327,
+          "price": 5.28,
+          "uptime_pct": 99.95
+        }
+      ]
+    },
+    {
+      "model": "z-ai/glm-5.3-flash",
+      "providers": 37,
+      "cheapest_provider": "relace",
+      "cheapest_price": 0.1278,
+      "cheapest_uptime_pct": 98.35,
+      "least_reliable_provider": "baidu",
+      "least_reliable_price": 0.5,
+      "least_reliable_uptime_pct": 94.58,
+      "cheapest_is_least_reliable": false,
+      "cheapest_reliability_rank": 33,
+      "median_uptime_pct": 99.91,
+      "cheapest_third_uptime_pct": 99.29,
+      "dearest_third_uptime_pct": 99.97,
+      "price_uptime_rank_correlation": 0.45,
+      "offers": [
+        {
+          "provider": "relace",
+          "rounds": 295,
+          "price": 0.1278,
+          "uptime_pct": 98.35
+        },
+        {
+          "provider": "darkbloom",
+          "rounds": 223,
+          "price": 0.18,
+          "uptime_pct": 98.99
+        },
+        {
+          "provider": "wafer",
+          "rounds": 327,
+          "price": 0.184,
+          "uptime_pct": 99.34
+        },
+        {
+          "provider": "paretoinference",
+          "rounds": 326,
+          "price": 0.2095,
+          "uptime_pct": 99.09
+        },
+        {
+          "provider": "pearlresearch",
+          "rounds": 165,
+          "price": 0.24,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "hyperbolic",
+          "rounds": 121,
+          "price": 0.2621,
+          "uptime_pct": 99.76
+        },
+        {
+          "provider": "cohere",
+          "rounds": 327,
+          "price": 0.2798,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "makora",
+          "rounds": 327,
+          "price": 0.2898,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "kt",
+          "rounds": 327,
+          "price": 0.3247,
+          "uptime_pct": 99.87
+        },
+        {
+          "provider": "inferencenet",
+          "rounds": 327,
+          "price": 0.3416,
+          "uptime_pct": 99.89
+        },
+        {
+          "provider": "digitalocean",
+          "rounds": 327,
+          "price": 0.3597,
+          "uptime_pct": 99.96
+        },
+        {
+          "provider": "ionstream",
+          "rounds": 59,
+          "price": 0.3602,
+          "uptime_pct": 96.27
+        },
+        {
+          "provider": "coreweave",
+          "rounds": 327,
+          "price": 0.38,
+          "uptime_pct": 98.17
+        },
+        {
+          "provider": "river",
+          "rounds": 327,
+          "price": 0.4,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "siliconflow",
+          "rounds": 327,
+          "price": 0.4,
+          "uptime_pct": 97.39
+        },
+        {
+          "provider": "crusoe",
+          "rounds": 327,
+          "price": 0.4006,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "doubleword",
+          "rounds": 223,
+          "price": 0.4361,
+          "uptime_pct": 99.23
+        },
+        {
+          "provider": "inworld",
+          "rounds": 75,
+          "price": 0.498,
+          "uptime_pct": 99.86
+        },
+        {
+          "provider": "deepinfra",
+          "rounds": 327,
+          "price": 0.499,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "baidu",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 94.58
+        },
+        {
+          "provider": "dekallm",
+          "rounds": 34,
+          "price": 0.5,
+          "uptime_pct": 99.59
+        },
+        {
+          "provider": "fireworks",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.91
+        },
+        {
+          "provider": "friendli",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.59
+        },
+        {
+          "provider": "inceptron",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "mistral",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.18
+        },
+        {
+          "provider": "modal",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "modelrun",
+          "rounds": 243,
+          "price": 0.5,
+          "uptime_pct": 99.98
+        },
+        {
+          "provider": "nearai",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.91
+        },
+        {
+          "provider": "nebius",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.88
+        },
+        {
+          "provider": "parasail",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "together",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "venice",
+          "rounds": 221,
+          "price": 0.5,
+          "uptime_pct": 99.95
+        },
+        {
+          "provider": "zai",
+          "rounds": 327,
+          "price": 0.5,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "baseten",
+          "rounds": 327,
+          "price": 0.5061,
+          "uptime_pct": 99.99
+        },
+        {
+          "provider": "particleai",
+          "rounds": 327,
+          "price": 0.5127,
+          "uptime_pct": 100
+        },
+        {
+          "provider": "sailresearch",
+          "rounds": 327,
+          "price": 0.625,
+          "uptime_pct": 99.97
+        },
+        {
+          "provider": "reka",
+          "rounds": 327,
+          "price": 0.6427,
+          "uptime_pct": 100
+        }
+      ]
+    }
+  ],
+  "tier_reliability": [
+    {
+      "tier": "budget",
+      "comparisons": 3501,
+      "tier_uptime_pct": 98.97,
+      "standard_uptime_pct": 99.68
+    },
+    {
+      "tier": "premium",
+      "comparisons": 8044,
+      "tier_uptime_pct": 99.9,
+      "standard_uptime_pct": 99.81
+    }
+  ],
+  "price_gaps": [
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "baseten",
+      "rounds": 348,
+      "first_price": 1.2153,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 65.8
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "crusoe",
+      "rounds": 346,
+      "first_price": 0.876,
+      "second_price": 1.2,
+      "median_gap_pct": -27,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepinfra",
+      "rounds": 347,
+      "first_price": 0.294,
+      "second_price": 0.2958,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "digitalocean",
+      "rounds": 345,
+      "first_price": 0.7795,
+      "second_price": 1.2,
+      "median_gap_pct": -35,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "doubleword",
+      "rounds": 345,
+      "first_price": 0.6792,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 27
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "fireworks",
+      "rounds": 348,
+      "first_price": 0.6034,
+      "second_price": 1.2,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 0.6
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "inceptron",
+      "rounds": 348,
+      "first_price": 0.7989,
+      "second_price": 0.7989,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "mistral",
+      "rounds": 343,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "morph",
+      "rounds": 271,
+      "first_price": 0.5269,
+      "second_price": 0.8,
+      "median_gap_pct": -35,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "nearai",
+      "rounds": 348,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "nebius",
+      "rounds": 348,
+      "first_price": 1.1972,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "primalabs",
+      "rounds": 328,
+      "first_price": 0.606,
+      "second_price": 0.96,
+      "median_gap_pct": -56.3,
+      "rounds_same_price_pct": 33.8
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "together",
+      "rounds": 230,
+      "first_price": 1.0139,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 53.5
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "venice",
+      "rounds": 348,
+      "first_price": 0.7442,
+      "second_price": 1.0931,
+      "median_gap_pct": -40,
+      "rounds_same_price_pct": 18.1
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "amazonbedrock",
+      "rounds": 225,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "deepinfra",
+      "rounds": 347,
+      "first_price": 0.34,
+      "second_price": 0.34,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "rounds": 317,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "venice",
+      "rounds": 61,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "amazonbedrock",
+      "rounds": 348,
+      "first_price": 0.72,
+      "second_price": 0.72,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "deepinfra",
+      "rounds": 334,
+      "first_price": 0.32,
+      "second_price": 0.32,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "groq",
+      "rounds": 324,
+      "first_price": 0.79,
+      "second_price": 0.79,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "amazonbedrock",
+      "rounds": 348,
+      "first_price": 15.0345,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.7
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "baseten",
+      "rounds": 348,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "deepinfra",
+      "rounds": 348,
+      "first_price": 14.25,
+      "second_price": 14.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "digitalocean",
+      "rounds": 348,
+      "first_price": 12.95,
+      "second_price": 15,
+      "median_gap_pct": -13.7,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "fireworks",
+      "rounds": 348,
+      "first_price": 8.2198,
+      "second_price": 15,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 1.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "modal",
+      "rounds": 348,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "nebius",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "together",
+      "rounds": 228,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "azure",
+      "rounds": 103,
+      "first_price": 11.5,
+      "second_price": 11.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "baseten",
+      "rounds": 346,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "deepinfra",
+      "rounds": 340,
+      "first_price": 9.5,
+      "second_price": 9.5029,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "digitalocean",
+      "rounds": 345,
+      "first_price": 9.5,
+      "second_price": 10,
+      "median_gap_pct": -5,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "doubleword",
+      "rounds": 320,
+      "first_price": 7.8175,
+      "second_price": 10,
+      "median_gap_pct": -27.5,
+      "rounds_same_price_pct": 3.1
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "fireworks",
+      "rounds": 347,
+      "first_price": 6.6643,
+      "second_price": 10,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 32.6
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "modal",
+      "rounds": 344,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "morph",
+      "rounds": 344,
+      "first_price": 9.994,
+      "second_price": 14,
+      "median_gap_pct": -26.3,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "nebius",
+      "rounds": 348,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "primalabs",
+      "rounds": 333,
+      "first_price": 9.4787,
+      "second_price": 9,
+      "median_gap_pct": 11.1,
+      "rounds_same_price_pct": 6.3
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "together",
+      "rounds": 222,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "amazonbedrock",
+      "rounds": 348,
+      "first_price": 0.6009,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.1
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "baseten",
+      "rounds": 348,
+      "first_price": 0.5049,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 76.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "cerebras",
+      "rounds": 348,
+      "first_price": 0.75,
+      "second_price": 0.75,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "crusoe",
+      "rounds": 346,
+      "first_price": 0.25,
+      "second_price": 0.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "deepinfra",
+      "rounds": 347,
+      "first_price": 0.17,
+      "second_price": 0.17,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "digitalocean",
+      "rounds": 348,
+      "first_price": 0.42,
+      "second_price": 0.7,
+      "median_gap_pct": -40,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "google",
+      "rounds": 348,
+      "first_price": 0.36,
+      "second_price": 0.36,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "rounds": 348,
+      "first_price": 0.7098,
+      "second_price": 0.7094,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "nebius",
+      "rounds": 348,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "sambanova",
+      "rounds": 250,
+      "first_price": 0.95,
+      "second_price": 0.59,
+      "median_gap_pct": 61,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "together",
+      "rounds": 120,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "venice",
+      "rounds": 69,
+      "first_price": 0.15,
+      "second_price": 0.3,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "amazonbedrock",
+      "rounds": 348,
+      "first_price": 0.299,
+      "second_price": 0.3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "deepinfra",
+      "rounds": 348,
+      "first_price": 0.14,
+      "second_price": 0.14,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "groq",
+      "rounds": 348,
+      "first_price": 0.3602,
+      "second_price": 0.3597,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "cerebras",
+      "rounds": 348,
+      "first_price": 1.49,
+      "second_price": 1.49,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "crusoe",
+      "rounds": 111,
+      "first_price": 2,
+      "second_price": 2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "deepinfra",
+      "rounds": 347,
+      "first_price": 1.875,
+      "second_price": 1.8786,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "nearai",
+      "rounds": 348,
+      "first_price": 1.35,
+      "second_price": 1.35,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "nebius",
+      "rounds": 348,
+      "first_price": 3,
+      "second_price": 3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "tenstorrent",
+      "rounds": 345,
+      "first_price": 1.4006,
+      "second_price": 2,
+      "median_gap_pct": -30,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "amazonbedrock",
+      "rounds": 346,
+      "first_price": 5.28,
+      "second_price": 5.28,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "baseten",
+      "rounds": 348,
+      "first_price": 4.4296,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 76.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "crusoe",
+      "rounds": 345,
+      "first_price": 3.74,
+      "second_price": 4.4,
+      "median_gap_pct": -15,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "deepinfra",
+      "rounds": 347,
+      "first_price": 2.5,
+      "second_price": 2.5087,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "digitalocean",
+      "rounds": 347,
+      "first_price": 2.86,
+      "second_price": 4.4,
+      "median_gap_pct": -35,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "doubleword",
+      "rounds": 346,
+      "first_price": 1.9889,
+      "second_price": 4.4,
+      "median_gap_pct": -60.2,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "fireworks",
+      "rounds": 348,
+      "first_price": 2.2537,
+      "second_price": 4.4,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 2
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "friendli",
+      "rounds": 346,
+      "first_price": 3.96,
+      "second_price": 3.96,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "inceptron",
+      "rounds": 346,
+      "first_price": 2.5803,
+      "second_price": 2.57,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 73.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "mistral",
+      "rounds": 348,
+      "first_price": 4.4025,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "modal",
+      "rounds": 348,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "nebius",
+      "rounds": 348,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "sambanova",
+      "rounds": 344,
+      "first_price": 4.4,
+      "second_price": 8.8,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "tenstorrent",
+      "rounds": 341,
+      "first_price": 2.5,
+      "second_price": 2.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "together",
+      "rounds": 230,
+      "first_price": 4.1881,
+      "second_price": 4.1953,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 91.3
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "venice",
+      "rounds": 62,
+      "first_price": 4.4,
+      "second_price": 5.5,
+      "median_gap_pct": -20,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "baseten",
+      "rounds": 347,
+      "first_price": 0.5044,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 66
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "crusoe",
+      "rounds": 258,
+      "first_price": 0.4,
+      "second_price": 0.5,
+      "median_gap_pct": -20,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "deepinfra",
+      "rounds": 347,
+      "first_price": 0.499,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "digitalocean",
+      "rounds": 347,
+      "first_price": 0.3577,
+      "second_price": 0.5,
+      "median_gap_pct": -25,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "doubleword",
+      "rounds": 232,
+      "first_price": 0.431,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 56.9
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "fireworks",
+      "rounds": 348,
+      "first_price": 0.3337,
+      "second_price": 0.5,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 32.8
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "friendli",
+      "rounds": 344,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "inceptron",
+      "rounds": 347,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "mistral",
+      "rounds": 342,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "modal",
+      "rounds": 348,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "morph",
+      "rounds": 103,
+      "first_price": 1.271,
+      "second_price": 0.6019,
+      "median_gap_pct": 115.8,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "nearai",
+      "rounds": 347,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "nebius",
+      "rounds": 347,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "together",
+      "rounds": 231,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "huggingface_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "venice",
+      "rounds": 222,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "anyscale",
+      "rounds": 100,
+      "first_price": 0.5998,
+      "second_price": 0.6048,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 96
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "baseten",
+      "rounds": 327,
+      "first_price": 1.2156,
+      "second_price": 1.2137,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 89.6
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "cloudflare",
+      "rounds": 327,
+      "first_price": 0.3009,
+      "second_price": 0.3009,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "cohere",
+      "rounds": 325,
+      "first_price": 0.2708,
+      "second_price": 0.2708,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "confidentialai",
+      "rounds": 123,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "coreweave",
+      "rounds": 327,
+      "first_price": 1.0954,
+      "second_price": 1.0973,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "crusoe",
+      "rounds": 327,
+      "first_price": 0.8767,
+      "second_price": 0.8767,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 0.294,
+      "second_price": 0.294,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "digitalocean",
+      "rounds": 324,
+      "first_price": 0.7794,
+      "second_price": 0.7794,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "doubleword",
+      "rounds": 324,
+      "first_price": 0.6946,
+      "second_price": 0.6947,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 72.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "featherless",
+      "rounds": 191,
+      "first_price": 0.9,
+      "second_price": 0.9,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "fireworks",
+      "rounds": 327,
+      "first_price": 1.2,
+      "second_price": 0.6037,
+      "median_gap_pct": 100,
+      "rounds_same_price_pct": 0.6
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "inceptron",
+      "rounds": 327,
+      "first_price": 0.7966,
+      "second_price": 0.7966,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "inferencenet",
+      "rounds": 327,
+      "first_price": 0.6052,
+      "second_price": 0.6057,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "inworld",
+      "rounds": 27,
+      "first_price": 1.1644,
+      "second_price": 1.1644,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "ionstream",
+      "rounds": 238,
+      "first_price": 0.62,
+      "second_price": 0.62,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "krea",
+      "rounds": 25,
+      "first_price": 1.124,
+      "second_price": 1.124,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "makora",
+      "rounds": 318,
+      "first_price": 0.7987,
+      "second_price": 0.7987,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "mistral",
+      "rounds": 327,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "modal",
+      "rounds": 327,
+      "first_price": 1,
+      "second_price": 1.0031,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "modelrun",
+      "rounds": 244,
+      "first_price": 0.3119,
+      "second_price": 0.3126,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "morph",
+      "rounds": 270,
+      "first_price": 0.52,
+      "second_price": 0.527,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.6
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "nearai",
+      "rounds": 327,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "nebius",
+      "rounds": 327,
+      "first_price": 1.1971,
+      "second_price": 1.1971,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "parasail",
+      "rounds": 326,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "paretoinference",
+      "rounds": 244,
+      "first_price": 0.359,
+      "second_price": 0.3578,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 88.9
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "particleai",
+      "rounds": 327,
+      "first_price": 0.7751,
+      "second_price": 0.7751,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "pearlresearch",
+      "rounds": 327,
+      "first_price": 0.3,
+      "second_price": 0.3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "primalabs",
+      "rounds": 306,
+      "first_price": 0.6182,
+      "second_price": 0.6194,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "primeintellect",
+      "rounds": 310,
+      "first_price": 0.7028,
+      "second_price": 0.7028,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "reka",
+      "rounds": 323,
+      "first_price": 0.5043,
+      "second_price": 0.5043,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "relace",
+      "rounds": 325,
+      "first_price": 0.2791,
+      "second_price": 0.2794,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "river",
+      "rounds": 327,
+      "first_price": 0.48,
+      "second_price": 0.48,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "sailresearch",
+      "rounds": 271,
+      "first_price": 0.2624,
+      "second_price": 0.2623,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.6
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "tenstorrent",
+      "rounds": 313,
+      "first_price": 0.25,
+      "second_price": 0.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "together",
+      "rounds": 233,
+      "first_price": 1.2,
+      "second_price": 1.0129,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 53.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "venice",
+      "rounds": 327,
+      "first_price": 0.7556,
+      "second_price": 0.7577,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "wafer",
+      "rounds": 327,
+      "first_price": 0.4988,
+      "second_price": 0.4988,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "akashml",
+      "rounds": 88,
+      "first_price": 0.24,
+      "second_price": 0.24,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "amazonbedrock",
+      "rounds": 204,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "cloudflare",
+      "rounds": 327,
+      "first_price": 0.3,
+      "second_price": 0.3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "coreweave",
+      "rounds": 323,
+      "first_price": 0.3,
+      "second_price": 0.3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 0.34,
+      "second_price": 0.34,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "rounds": 296,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "inworld",
+      "rounds": 27,
+      "first_price": 0.3312,
+      "second_price": 0.3312,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "ionet",
+      "rounds": 319,
+      "first_price": 0.2641,
+      "second_price": 0.2641,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "makora",
+      "rounds": 324,
+      "first_price": 0.2542,
+      "second_price": 0.2543,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "nextbit",
+      "rounds": 326,
+      "first_price": 0.2328,
+      "second_price": 0.233,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 93.9
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "parasail",
+      "rounds": 327,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "primeintellect",
+      "rounds": 327,
+      "first_price": 0.3503,
+      "second_price": 0.3501,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 61.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "venice",
+      "rounds": 60,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "akashml",
+      "rounds": 80,
+      "first_price": 0.52,
+      "second_price": 0.52,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "amazonbedrock",
+      "rounds": 327,
+      "first_price": 0.72,
+      "second_price": 0.72,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "cloudflare",
+      "rounds": 327,
+      "first_price": 2.253,
+      "second_price": 2.253,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "coreweave",
+      "rounds": 327,
+      "first_price": 0.71,
+      "second_price": 0.71,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "groq",
+      "rounds": 327,
+      "first_price": 0.79,
+      "second_price": 0.79,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "parasail",
+      "rounds": 324,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "amazonbedrock",
+      "rounds": 327,
+      "first_price": 15,
+      "second_price": 15.0321,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.9
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "baseten",
+      "rounds": 327,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "deepinfra",
+      "rounds": 327,
+      "first_price": 14.25,
+      "second_price": 14.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "digitalocean",
+      "rounds": 327,
+      "first_price": 12.95,
+      "second_price": 12.95,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "fireworks",
+      "rounds": 327,
+      "first_price": 15,
+      "second_price": 8.3119,
+      "median_gap_pct": 100,
+      "rounds_same_price_pct": 1.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "inferactvllm",
+      "rounds": 24,
+      "first_price": 11.925,
+      "second_price": 11.8917,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 83.3
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "inferencenet",
+      "rounds": 327,
+      "first_price": 15.75,
+      "second_price": 15.7775,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "makora",
+      "rounds": 323,
+      "first_price": 16.3034,
+      "second_price": 16.3065,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.1
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "modal",
+      "rounds": 327,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "nebius",
+      "rounds": 305,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "parasail",
+      "rounds": 327,
+      "first_price": 15,
+      "second_price": 15.0688,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.1
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "particleai",
+      "rounds": 104,
+      "first_price": 11.39,
+      "second_price": 11.39,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "relace",
+      "rounds": 241,
+      "first_price": 7.8293,
+      "second_price": 7.8293,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "river",
+      "rounds": 323,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "sailresearch",
+      "rounds": 312,
+      "first_price": 16.58,
+      "second_price": 16.58,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "together",
+      "rounds": 230,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3",
+      "provider": "wafer",
+      "rounds": 327,
+      "first_price": 9.6065,
+      "second_price": 9.6065,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "akashml",
+      "rounds": 89,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "amazonbedrock",
+      "rounds": 327,
+      "first_price": 20,
+      "second_price": 20.0306,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "azure",
+      "rounds": 82,
+      "first_price": 11.5,
+      "second_price": 11.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "baseten",
+      "rounds": 325,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "deepinfra",
+      "rounds": 319,
+      "first_price": 9.5,
+      "second_price": 9.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "digitalocean",
+      "rounds": 325,
+      "first_price": 9.5,
+      "second_price": 9.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "doubleword",
+      "rounds": 302,
+      "first_price": 7.7969,
+      "second_price": 7.7917,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 94
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "featherless",
+      "rounds": 67,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "fireworks",
+      "rounds": 326,
+      "first_price": 10,
+      "second_price": 6.7561,
+      "median_gap_pct": 100,
+      "rounds_same_price_pct": 34.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "inferactvllm",
+      "rounds": 201,
+      "first_price": 10.0149,
+      "second_price": 10.0124,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "inferencenet",
+      "rounds": 327,
+      "first_price": 7.9623,
+      "second_price": 8.038,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.9
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "ionet",
+      "rounds": 65,
+      "first_price": 8.0646,
+      "second_price": 8.1108,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 89.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "makora",
+      "rounds": 322,
+      "first_price": 9.49,
+      "second_price": 9.49,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "modal",
+      "rounds": 324,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "morph",
+      "rounds": 324,
+      "first_price": 9.9093,
+      "second_price": 9.9115,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 48.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "nebius",
+      "rounds": 327,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "ornn",
+      "rounds": 27,
+      "first_price": 5.0185,
+      "second_price": 5.02,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 96.3
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "parasail",
+      "rounds": 250,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "paretoinference",
+      "rounds": 247,
+      "first_price": 7,
+      "second_price": 7,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "particleai",
+      "rounds": 323,
+      "first_price": 8.7298,
+      "second_price": 8.7305,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 92.6
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "primalabs",
+      "rounds": 305,
+      "first_price": 9.3607,
+      "second_price": 9.4341,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 91.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "reka",
+      "rounds": 325,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "relace",
+      "rounds": 308,
+      "first_price": 8.0711,
+      "second_price": 8.0716,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "river",
+      "rounds": 324,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "sailresearch",
+      "rounds": 318,
+      "first_price": 9.3447,
+      "second_price": 9.3447,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "together",
+      "rounds": 224,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "wafer",
+      "rounds": 324,
+      "first_price": 8.1346,
+      "second_price": 8.1457,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "akashml",
+      "rounds": 87,
+      "first_price": 0.187,
+      "second_price": 0.187,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "amazonbedrock",
+      "rounds": 327,
+      "first_price": 0.6,
+      "second_price": 0.6009,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.1
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "baseten",
+      "rounds": 327,
+      "first_price": 0.5025,
+      "second_price": 0.5025,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 94.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "cerebras",
+      "rounds": 327,
+      "first_price": 0.75,
+      "second_price": 0.75,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "coreweave",
+      "rounds": 324,
+      "first_price": 0.17,
+      "second_price": 0.17,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "crusoe",
+      "rounds": 325,
+      "first_price": 0.25,
+      "second_price": 0.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 0.17,
+      "second_price": 0.17,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "digitalocean",
+      "rounds": 327,
+      "first_price": 0.42,
+      "second_price": 0.42,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "google",
+      "rounds": 327,
+      "first_price": 0.36,
+      "second_price": 0.36,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "rounds": 327,
+      "first_price": 0.7093,
+      "second_price": 0.7098,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "nearai",
+      "rounds": 327,
+      "first_price": 0.15,
+      "second_price": 0.15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "nebius",
+      "rounds": 327,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "parasail",
+      "rounds": 327,
+      "first_price": 0.75,
+      "second_price": 0.75,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "primeintellect",
+      "rounds": 327,
+      "first_price": 0.2289,
+      "second_price": 0.2306,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 79.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "sambanova",
+      "rounds": 237,
+      "first_price": 0.95,
+      "second_price": 0.95,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "together",
+      "rounds": 224,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-120b",
+      "provider": "venice",
+      "rounds": 68,
+      "first_price": 0.15,
+      "second_price": 0.15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "akashml",
+      "rounds": 88,
+      "first_price": 0.09,
+      "second_price": 0.09,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "amazonbedrock",
+      "rounds": 327,
+      "first_price": 0.2982,
+      "second_price": 0.2988,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "coreweave",
+      "rounds": 327,
+      "first_price": 0.13,
+      "second_price": 0.13,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "deepinfra",
+      "rounds": 327,
+      "first_price": 0.14,
+      "second_price": 0.14,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "groq",
+      "rounds": 327,
+      "first_price": 0.3596,
+      "second_price": 0.3602,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "parasail",
+      "rounds": 319,
+      "first_price": 0.15,
+      "second_price": 0.15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "openai/gpt-oss-20b",
+      "provider": "primeintellect",
+      "rounds": 327,
+      "first_price": 0.2924,
+      "second_price": 0.2925,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 60.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "akashml",
+      "rounds": 89,
+      "first_price": 1.98,
+      "second_price": 1.98,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "cerebras",
+      "rounds": 327,
+      "first_price": 1.49,
+      "second_price": 1.49,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "cloudflare",
+      "rounds": 326,
+      "first_price": 3.2,
+      "second_price": 3.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "coreweave",
+      "rounds": 325,
+      "first_price": 2.6239,
+      "second_price": 2.6292,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "crusoe",
+      "rounds": 90,
+      "first_price": 2,
+      "second_price": 2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 1.875,
+      "second_price": 1.875,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "ionstream",
+      "rounds": 123,
+      "first_price": 1.95,
+      "second_price": 1.95,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "modal",
+      "rounds": 327,
+      "first_price": 2.3,
+      "second_price": 2.3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "modelrun",
+      "rounds": 259,
+      "first_price": 1.6228,
+      "second_price": 1.6243,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "nearai",
+      "rounds": 327,
+      "first_price": 1.35,
+      "second_price": 1.35,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "nebius",
+      "rounds": 327,
+      "first_price": 3,
+      "second_price": 3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "parasail",
+      "rounds": 327,
+      "first_price": 2.2,
+      "second_price": 2.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "pearlresearch",
+      "rounds": 264,
+      "first_price": 2,
+      "second_price": 2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "primeintellect",
+      "rounds": 327,
+      "first_price": 2.1769,
+      "second_price": 2.1969,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 55.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "reka",
+      "rounds": 327,
+      "first_price": 1.5083,
+      "second_price": 1.5083,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "river",
+      "rounds": 322,
+      "first_price": 2,
+      "second_price": 2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "tenstorrent",
+      "rounds": 324,
+      "first_price": 1.4006,
+      "second_price": 1.4006,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "wafer",
+      "rounds": 324,
+      "first_price": 1.96,
+      "second_price": 1.96,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "akashml",
+      "rounds": 89,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "amazonbedrock",
+      "rounds": 326,
+      "first_price": 5.28,
+      "second_price": 5.28,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "baseten",
+      "rounds": 327,
+      "first_price": 4.4363,
+      "second_price": 4.4363,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 95.1
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "cloudflare",
+      "rounds": 327,
+      "first_price": 1.8032,
+      "second_price": 1.8025,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "cohere",
+      "rounds": 326,
+      "first_price": 3.5,
+      "second_price": 3.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "coreweave",
+      "rounds": 327,
+      "first_price": 3,
+      "second_price": 3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "crusoe",
+      "rounds": 326,
+      "first_price": 3.7441,
+      "second_price": 3.7441,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "decart",
+      "rounds": 327,
+      "first_price": 1.7948,
+      "second_price": 1.7949,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 93
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 2.5,
+      "second_price": 2.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "digitalocean",
+      "rounds": 326,
+      "first_price": 2.86,
+      "second_price": 2.86,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "doubleword",
+      "rounds": 325,
+      "first_price": 1.9755,
+      "second_price": 1.9925,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "featherless",
+      "rounds": 279,
+      "first_price": 4.3937,
+      "second_price": 4.3937,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "fireworks",
+      "rounds": 327,
+      "first_price": 4.4,
+      "second_price": 2.2505,
+      "median_gap_pct": 100,
+      "rounds_same_price_pct": 2.1
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "friendli",
+      "rounds": 325,
+      "first_price": 3.96,
+      "second_price": 3.96,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "inceptron",
+      "rounds": 325,
+      "first_price": 2.6192,
+      "second_price": 2.6215,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "inferencenet",
+      "rounds": 327,
+      "first_price": 3.3234,
+      "second_price": 3.3264,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "makora",
+      "rounds": 324,
+      "first_price": 2.6988,
+      "second_price": 2.7068,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "mistral",
+      "rounds": 327,
+      "first_price": 4.4,
+      "second_price": 4.4027,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "modal",
+      "rounds": 327,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "modelrun",
+      "rounds": 261,
+      "first_price": 1.8368,
+      "second_price": 1.8368,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "nebius",
+      "rounds": 327,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "parasail",
+      "rounds": 326,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "pearlresearch",
+      "rounds": 325,
+      "first_price": 1.5,
+      "second_price": 1.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "reka",
+      "rounds": 325,
+      "first_price": 3,
+      "second_price": 3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "relace",
+      "rounds": 327,
+      "first_price": 1.3387,
+      "second_price": 1.3387,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "sailresearch",
+      "rounds": 326,
+      "first_price": 3,
+      "second_price": 3.0331,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "sambanova",
+      "rounds": 323,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "tenstorrent",
+      "rounds": 318,
+      "first_price": 2.4947,
+      "second_price": 2.4947,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "together",
+      "rounds": 232,
+      "first_price": 4.1629,
+      "second_price": 4.1862,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "venice",
+      "rounds": 61,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3",
+      "provider": "wafer",
+      "rounds": 323,
+      "first_price": 1.401,
+      "second_price": 1.401,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "baseten",
+      "rounds": 326,
+      "first_price": 0.5061,
+      "second_price": 0.5053,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 89.3
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "cohere",
+      "rounds": 324,
+      "first_price": 0.2802,
+      "second_price": 0.2805,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "coreweave",
+      "rounds": 317,
+      "first_price": 0.38,
+      "second_price": 0.38,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "crusoe",
+      "rounds": 326,
+      "first_price": 0.4006,
+      "second_price": 0.4006,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 0.499,
+      "second_price": 0.499,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "dekallm",
+      "rounds": 32,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "digitalocean",
+      "rounds": 326,
+      "first_price": 0.3597,
+      "second_price": 0.3598,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "doubleword",
+      "rounds": 212,
+      "first_price": 0.4389,
+      "second_price": 0.4396,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.5
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "fireworks",
+      "rounds": 327,
+      "first_price": 0.5,
+      "second_price": 0.3375,
+      "median_gap_pct": 100,
+      "rounds_same_price_pct": 34.9
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "friendli",
+      "rounds": 323,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "hyperbolic",
+      "rounds": 36,
+      "first_price": 0.2276,
+      "second_price": 0.2276,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "inceptron",
+      "rounds": 326,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "inferencenet",
+      "rounds": 327,
+      "first_price": 0.3416,
+      "second_price": 0.3412,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "inworld",
+      "rounds": 27,
+      "first_price": 0.4944,
+      "second_price": 0.4944,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "ionstream",
+      "rounds": 54,
+      "first_price": 0.35,
+      "second_price": 0.3537,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 94.4
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "makora",
+      "rounds": 327,
+      "first_price": 0.2898,
+      "second_price": 0.2898,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "mistral",
+      "rounds": 321,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "modal",
+      "rounds": 327,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "modelrun",
+      "rounds": 242,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "nearai",
+      "rounds": 326,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "nebius",
+      "rounds": 326,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "parasail",
+      "rounds": 327,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "paretoinference",
+      "rounds": 296,
+      "first_price": 0.2142,
+      "second_price": 0.214,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "particleai",
+      "rounds": 327,
+      "first_price": 0.5127,
+      "second_price": 0.5121,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.2
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "pearlresearch",
+      "rounds": 164,
+      "first_price": 0.24,
+      "second_price": 0.24,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "reka",
+      "rounds": 327,
+      "first_price": 0.6427,
+      "second_price": 0.6413,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.7
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "relace",
+      "rounds": 282,
+      "first_price": 0.1282,
+      "second_price": 0.1276,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 97.9
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "river",
+      "rounds": 327,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "sailresearch",
+      "rounds": 327,
+      "first_price": 0.625,
+      "second_price": 0.625,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "together",
+      "rounds": 233,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "venice",
+      "rounds": 221,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_huggingface",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "wafer",
+      "rounds": 323,
+      "first_price": 0.184,
+      "second_price": 0.184,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "ambient",
+      "rounds": 325,
+      "first_price": 0.25,
+      "second_price": 0.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "baseten",
+      "rounds": 325,
+      "first_price": 1.2135,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 70.2
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "crusoe",
+      "rounds": 323,
+      "first_price": 0.876,
+      "second_price": 1.2,
+      "median_gap_pct": -27,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepinfra",
+      "rounds": 325,
+      "first_price": 0.294,
+      "second_price": 0.2959,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "rounds": 194,
+      "first_price": 0.7052,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 82.5
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "digitalocean",
+      "rounds": 325,
+      "first_price": 0.7794,
+      "second_price": 1.2,
+      "median_gap_pct": -35,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "doubleword",
+      "rounds": 323,
+      "first_price": 0.6959,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 29.1
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "fireworks",
+      "rounds": 325,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "google",
+      "rounds": 323,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "inceptron",
+      "rounds": 325,
+      "first_price": 0.7988,
+      "second_price": 0.7988,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "mistral",
+      "rounds": 325,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "morph",
+      "rounds": 270,
+      "first_price": 0.52,
+      "second_price": 0.8,
+      "median_gap_pct": -35,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "nearai",
+      "rounds": 325,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "nebius",
+      "rounds": 325,
+      "first_price": 1.1971,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "primalabs",
+      "rounds": 313,
+      "first_price": 0.6207,
+      "second_price": 0.96,
+      "median_gap_pct": -56.3,
+      "rounds_same_price_pct": 36.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "together",
+      "rounds": 324,
+      "first_price": 1.2,
+      "second_price": 1.2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "venice",
+      "rounds": 325,
+      "first_price": 0.757,
+      "second_price": 1.1075,
+      "median_gap_pct": -40,
+      "rounds_same_price_pct": 19.1
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "amazonbedrock",
+      "rounds": 202,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "chutes",
+      "rounds": 285,
+      "first_price": 0.1339,
+      "second_price": 0.1315,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 87.7
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 0.34,
+      "second_price": 0.34,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "rounds": 326,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "siliconflow",
+      "rounds": 326,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": "venice",
+      "rounds": 61,
+      "first_price": 0.4,
+      "second_price": 0.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "amazonbedrock",
+      "rounds": 326,
+      "first_price": 0.72,
+      "second_price": 0.72,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "groq",
+      "rounds": 325,
+      "first_price": 0.79,
+      "second_price": 0.79,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "alibaba",
+      "rounds": 326,
+      "first_price": 17.2431,
+      "second_price": 15,
+      "median_gap_pct": 15,
+      "rounds_same_price_pct": 0.3
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "amazonbedrock",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "baseten",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "chutes",
+      "rounds": 326,
+      "first_price": 9.5,
+      "second_price": 9.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 14.25,
+      "second_price": 14.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "digitalocean",
+      "rounds": 326,
+      "first_price": 12.95,
+      "second_price": 15,
+      "median_gap_pct": -13.7,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "fireworks",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "modal",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "moonshotai",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "nebius",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3",
+      "provider": "together",
+      "rounds": 326,
+      "first_price": 15,
+      "second_price": 15,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "alibaba",
+      "rounds": 323,
+      "first_price": 11.5,
+      "second_price": 9.7158,
+      "median_gap_pct": 19.7,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "azure",
+      "rounds": 81,
+      "first_price": 11.5,
+      "second_price": 11.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "baseten",
+      "rounds": 323,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "deepinfra",
+      "rounds": 325,
+      "first_price": 9.5,
+      "second_price": 9.5031,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "digitalocean",
+      "rounds": 325,
+      "first_price": 9.5,
+      "second_price": 10,
+      "median_gap_pct": -5,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "doubleword",
+      "rounds": 323,
+      "first_price": 7.7302,
+      "second_price": 10,
+      "median_gap_pct": -27.5,
+      "rounds_same_price_pct": 3.1
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "fireworks",
+      "rounds": 325,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "modal",
+      "rounds": 324,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "moonshotai",
+      "rounds": 325,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "morph",
+      "rounds": 325,
+      "first_price": 9.9239,
+      "second_price": 14,
+      "median_gap_pct": -26.7,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "nebius",
+      "rounds": 325,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "primalabs",
+      "rounds": 313,
+      "first_price": 9.3786,
+      "second_price": 9,
+      "median_gap_pct": 11.1,
+      "rounds_same_price_pct": 7
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider": "together",
+      "rounds": 325,
+      "first_price": 10,
+      "second_price": 10,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "amazonbedrock",
+      "rounds": 325,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "baseten",
+      "rounds": 325,
+      "first_price": 0.5032,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 81.5
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "cerebras",
+      "rounds": 325,
+      "first_price": 0.75,
+      "second_price": 0.75,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "crusoe",
+      "rounds": 325,
+      "first_price": 0.25,
+      "second_price": 0.25,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "deepinfra",
+      "rounds": 325,
+      "first_price": 0.17,
+      "second_price": 0.17,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "digitalocean",
+      "rounds": 325,
+      "first_price": 0.42,
+      "second_price": 0.7,
+      "median_gap_pct": -40,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "google",
+      "rounds": 325,
+      "first_price": 0.36,
+      "second_price": 0.36,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "rounds": 325,
+      "first_price": 0.7093,
+      "second_price": 0.7093,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "nebius",
+      "rounds": 325,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "sambanova",
+      "rounds": 325,
+      "first_price": 0.95,
+      "second_price": 0.59,
+      "median_gap_pct": 61,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "siliconflow",
+      "rounds": 325,
+      "first_price": 0.6,
+      "second_price": 0.45,
+      "median_gap_pct": 33.3,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "together",
+      "rounds": 123,
+      "first_price": 0.6,
+      "second_price": 0.6,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-120b",
+      "provider": "venice",
+      "rounds": 69,
+      "first_price": 0.15,
+      "second_price": 0.3,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "amazonbedrock",
+      "rounds": 326,
+      "first_price": 0.2982,
+      "second_price": 0.3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 98.8
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "deepinfra",
+      "rounds": 326,
+      "first_price": 0.14,
+      "second_price": 0.14,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "groq",
+      "rounds": 326,
+      "first_price": 0.3596,
+      "second_price": 0.3596,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "openai/gpt-oss-20b",
+      "provider": "siliconflow",
+      "rounds": 326,
+      "first_price": 0.18,
+      "second_price": 0.18,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "cerebras",
+      "rounds": 325,
+      "first_price": 1.49,
+      "second_price": 1.49,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "chutes",
+      "rounds": 325,
+      "first_price": 1.2594,
+      "second_price": 1.2692,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 74.8
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "crusoe",
+      "rounds": 90,
+      "first_price": 2,
+      "second_price": 2,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "deepinfra",
+      "rounds": 325,
+      "first_price": 1.875,
+      "second_price": 1.8789,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "nearai",
+      "rounds": 325,
+      "first_price": 1.35,
+      "second_price": 1.35,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "nebius",
+      "rounds": 325,
+      "first_price": 3,
+      "second_price": 3,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "tenstorrent",
+      "rounds": 325,
+      "first_price": 1.4012,
+      "second_price": 2,
+      "median_gap_pct": -30,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "alibaba",
+      "rounds": 323,
+      "first_price": 3.74,
+      "second_price": 4.4,
+      "median_gap_pct": -15,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "amazonbedrock",
+      "rounds": 325,
+      "first_price": 5.28,
+      "second_price": 5.28,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "baseten",
+      "rounds": 325,
+      "first_price": 4.4284,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 81.5
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "crusoe",
+      "rounds": 323,
+      "first_price": 3.74,
+      "second_price": 4.4,
+      "median_gap_pct": -15,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "deepinfra",
+      "rounds": 325,
+      "first_price": 2.5,
+      "second_price": 2.5092,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "digitalocean",
+      "rounds": 325,
+      "first_price": 2.86,
+      "second_price": 4.4,
+      "median_gap_pct": -35,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "doubleword",
+      "rounds": 325,
+      "first_price": 1.9774,
+      "second_price": 4.4,
+      "median_gap_pct": -60.2,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "fireworks",
+      "rounds": 325,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "friendli",
+      "rounds": 325,
+      "first_price": 3.96,
+      "second_price": 3.96,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "inceptron",
+      "rounds": 325,
+      "first_price": 2.6219,
+      "second_price": 2.6132,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 70.5
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "mistral",
+      "rounds": 325,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "modal",
+      "rounds": 325,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "nebius",
+      "rounds": 325,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "sambanova",
+      "rounds": 325,
+      "first_price": 4.4,
+      "second_price": 8.8,
+      "median_gap_pct": -50,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "siliconflow",
+      "rounds": 325,
+      "first_price": 1.9,
+      "second_price": 4.4,
+      "median_gap_pct": -56.8,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "tenstorrent",
+      "rounds": 323,
+      "first_price": 2.5,
+      "second_price": 2.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "together",
+      "rounds": 325,
+      "first_price": 4.1049,
+      "second_price": 4.1265,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 95.1
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "venice",
+      "rounds": 61,
+      "first_price": 4.4,
+      "second_price": 5.5,
+      "median_gap_pct": -20,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3",
+      "provider": "zai",
+      "rounds": 325,
+      "first_price": 4.4,
+      "second_price": 4.4,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "baseten",
+      "rounds": 325,
+      "first_price": 0.5052,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 70.5
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "crusoe",
+      "rounds": 236,
+      "first_price": 0.4,
+      "second_price": 0.5,
+      "median_gap_pct": -20,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "deepinfra",
+      "rounds": 325,
+      "first_price": 0.499,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 99.4
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "digitalocean",
+      "rounds": 325,
+      "first_price": 0.3599,
+      "second_price": 0.5,
+      "median_gap_pct": -25,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "doubleword",
+      "rounds": 221,
+      "first_price": 0.437,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 60.6
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "fireworks",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "friendli",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "inceptron",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "mistral",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "modal",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "nearai",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "nebius",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "siliconflow",
+      "rounds": 325,
+      "first_price": 0.4,
+      "second_price": 0.5,
+      "median_gap_pct": -20,
+      "rounds_same_price_pct": 0
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "together",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "venice",
+      "rounds": 221,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    },
+    {
+      "comparison": "openrouter_vs_list",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "zai",
+      "rounds": 325,
+      "first_price": 0.5,
+      "second_price": 0.5,
+      "median_gap_pct": 0,
+      "rounds_same_price_pct": 100
+    }
+  ],
+  "availability_by_hour": [
+    {
+      "hour_utc": 0,
+      "rounds": 14,
+      "mean_uptime_pct": 99.497,
+      "median_uptime_pct": 99.634,
+      "standard_error": 0.128,
+      "offers_below_95_pct": 1.57
+    },
+    {
+      "hour_utc": 1,
+      "rounds": 13,
+      "mean_uptime_pct": 99.435,
+      "median_uptime_pct": 99.459,
+      "standard_error": 0.123,
+      "offers_below_95_pct": 1.31
+    },
+    {
+      "hour_utc": 2,
+      "rounds": 13,
+      "mean_uptime_pct": 99.575,
+      "median_uptime_pct": 99.514,
+      "standard_error": 0.077,
+      "offers_below_95_pct": 1.35
+    },
+    {
+      "hour_utc": 3,
+      "rounds": 13,
+      "mean_uptime_pct": 99.52,
+      "median_uptime_pct": 99.507,
+      "standard_error": 0.097,
+      "offers_below_95_pct": 1.32
+    },
+    {
+      "hour_utc": 4,
+      "rounds": 13,
+      "mean_uptime_pct": 99.294,
+      "median_uptime_pct": 99.338,
+      "standard_error": 0.109,
+      "offers_below_95_pct": 2.02
+    },
+    {
+      "hour_utc": 5,
+      "rounds": 13,
+      "mean_uptime_pct": 99.407,
+      "median_uptime_pct": 99.543,
+      "standard_error": 0.146,
+      "offers_below_95_pct": 1.55
+    },
+    {
+      "hour_utc": 6,
+      "rounds": 13,
+      "mean_uptime_pct": 99.533,
+      "median_uptime_pct": 99.521,
+      "standard_error": 0.085,
+      "offers_below_95_pct": 1.3
+    },
+    {
+      "hour_utc": 7,
+      "rounds": 13,
+      "mean_uptime_pct": 99.518,
+      "median_uptime_pct": 99.605,
+      "standard_error": 0.088,
+      "offers_below_95_pct": 1.18
+    },
+    {
+      "hour_utc": 8,
+      "rounds": 13,
+      "mean_uptime_pct": 99.4,
+      "median_uptime_pct": 99.443,
+      "standard_error": 0.125,
+      "offers_below_95_pct": 1.54
+    },
+    {
+      "hour_utc": 9,
+      "rounds": 13,
+      "mean_uptime_pct": 99.387,
+      "median_uptime_pct": 99.543,
+      "standard_error": 0.087,
+      "offers_below_95_pct": 1.98
+    },
+    {
+      "hour_utc": 10,
+      "rounds": 12,
+      "mean_uptime_pct": 99.124,
+      "median_uptime_pct": 99.176,
+      "standard_error": 0.155,
+      "offers_below_95_pct": 2.14
+    },
+    {
+      "hour_utc": 11,
+      "rounds": 13,
+      "mean_uptime_pct": 99.362,
+      "median_uptime_pct": 99.395,
+      "standard_error": 0.103,
+      "offers_below_95_pct": 1.59
+    },
+    {
+      "hour_utc": 12,
+      "rounds": 13,
+      "mean_uptime_pct": 99.341,
+      "median_uptime_pct": 99.419,
+      "standard_error": 0.148,
+      "offers_below_95_pct": 1.94
+    },
+    {
+      "hour_utc": 13,
+      "rounds": 13,
+      "mean_uptime_pct": 99.409,
+      "median_uptime_pct": 99.35,
+      "standard_error": 0.109,
+      "offers_below_95_pct": 1.52
+    },
+    {
+      "hour_utc": 14,
+      "rounds": 14,
+      "mean_uptime_pct": 99.343,
+      "median_uptime_pct": 99.427,
+      "standard_error": 0.113,
+      "offers_below_95_pct": 1.65
+    },
+    {
+      "hour_utc": 15,
+      "rounds": 16,
+      "mean_uptime_pct": 99.389,
+      "median_uptime_pct": 99.29,
+      "standard_error": 0.108,
+      "offers_below_95_pct": 1.77
+    },
+    {
+      "hour_utc": 16,
+      "rounds": 17,
+      "mean_uptime_pct": 99.423,
+      "median_uptime_pct": 99.376,
+      "standard_error": 0.077,
+      "offers_below_95_pct": 1.61
+    },
+    {
+      "hour_utc": 17,
+      "rounds": 14,
+      "mean_uptime_pct": 99.404,
+      "median_uptime_pct": 99.544,
+      "standard_error": 0.122,
+      "offers_below_95_pct": 1.64
+    },
+    {
+      "hour_utc": 18,
+      "rounds": 14,
+      "mean_uptime_pct": 99.554,
+      "median_uptime_pct": 99.676,
+      "standard_error": 0.118,
+      "offers_below_95_pct": 1.33
+    },
+    {
+      "hour_utc": 19,
+      "rounds": 14,
+      "mean_uptime_pct": 99.622,
+      "median_uptime_pct": 99.638,
+      "standard_error": 0.083,
+      "offers_below_95_pct": 1.28
+    },
+    {
+      "hour_utc": 20,
+      "rounds": 14,
+      "mean_uptime_pct": 99.545,
+      "median_uptime_pct": 99.611,
+      "standard_error": 0.101,
+      "offers_below_95_pct": 1.64
+    },
+    {
+      "hour_utc": 21,
+      "rounds": 14,
+      "mean_uptime_pct": 99.417,
+      "median_uptime_pct": 99.495,
+      "standard_error": 0.12,
+      "offers_below_95_pct": 1.69
+    },
+    {
+      "hour_utc": 22,
+      "rounds": 14,
+      "mean_uptime_pct": 99.475,
+      "median_uptime_pct": 99.678,
+      "standard_error": 0.116,
+      "offers_below_95_pct": 1.65
+    },
+    {
+      "hour_utc": 23,
+      "rounds": 14,
+      "mean_uptime_pct": 99.539,
+      "median_uptime_pct": 99.583,
+      "standard_error": 0.113,
+      "offers_below_95_pct": 1.27
+    }
+  ]
+}
