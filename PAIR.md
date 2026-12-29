@@ -17,3 +17,5 @@ HW 6: Implemented by Lia (while Eyal was away on miluim), with Eyal performing f
 HW 7: Eyal wrote `bin/normalise.sh` and `bin/gaps.sh` and the matching README and SOURCE.md updates, with help from an AI assistant (Claude), and reviewed and tested them before committing.
 
 HW 8: Eyal was responsible for `bin/analyse.sh`, the README findings and the fix for the OpenRouter collection problem.
+
+HW 9: Lia created and pushed an initial Dockerfile (ubuntu:noble, WORKDIR /app, TZ=Asia/Jerusalem, dependencies, and script pipeline), built the image, fixed a post-reboot VM DNS issue, and synced with origin/main (abe9bbe), with help from an AI assistant.
